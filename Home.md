@@ -1,6 +1,5 @@
 Welcome to the ABootStrapXPagesTmpl wiki!
 
-
 Template setup
 Bootstrap Theme - http://getbootstrap.com
 JQuery  - http://jquery.com

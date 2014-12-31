@@ -9,7 +9,7 @@ ABootStrapXPagesTmpl is built using:
 - FontAwesome - http://fortawesome.github.io/Font-Awesome
 - Parsley - http://parsleyjs.org
 
-The template also has a custom page setup for reusing components on many pages with out duplicating headers, footers and resouces on many pages.  
+The template uses a custom page setup for reusing components on many pages with out duplicating headers, footers and resouces on many pages.  
 
 The template uses REST interfaces for ALL data to and from the server. The REST interfaces demoed are custom servlets and standard view servlets from Domino.  
 

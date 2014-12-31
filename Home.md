@@ -1,9 +1,10 @@
 ## What ?
-ABootStrapXPagesAPPTmpl will give you head start creating web applications with XPages using Bootstrap and JQuery and other tools
+ABootStrapXPagesAPPTmpl will give you head start creating web applications with XPages using Bootstrap, JQuery, JAVA, REST interfaces. 
 
-The project started off when we found out that customer demands did not meet our application. Our existing applications was created using One UI and standard XPages components and it did not fit. The customer needed it to work on multiple devices and PCs. And PCs come in many sizes and resolutions. 
+The project started off when we found out that customer demands did not meet our application. Our existing applications was created using One UI and standard XPages components and it did not fit. The customer needed it to work on multiple devices and PCs. And PCs come in many sizes and resolutions so we needed it to scale automatically. 
 
-After some researching we create this template that we use in many projects as a start template.
+After some researching we created this template with the tools we needed. 
+Its built from bottom and up and gives the developer the control that is needed. The template is setup with a "framework" for page rendering and REST interfaces for data. The template also shows how you can separate javascript client side and HTML for clean coding using JQuery.    
 
 So what did we do. 
 

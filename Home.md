@@ -11,7 +11,11 @@ ABootStrapXPagesTmpl is built using:
 
 The template uses a custom page setup for reusing components on many pages with out duplicating headers, footers and resouces on many pages.  
 
-The template uses REST interfaces for ALL data to and from the server. The REST interfaces demoed are custom servlets and standard view servlets from Domino.  
+The template uses REST interfaces for ALL data to and from the server. The REST interfaces demoed are custom servlets and standard view servlets from Domino.
+
+The templates creates creates clean HTML code. What you write will be printed on the page.
+
+Easy to get started with BootStrap and REST interfaces beacause it is already setup for you.   
 
 ## Who is it for ?
 - You work on many different platforms, and want to use those same skills in as many projects as you can. 

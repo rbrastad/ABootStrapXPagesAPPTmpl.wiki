@@ -1,5 +1,5 @@
 ## What ?
-ABootStrapXPagesTmpl will give you head start creating web applications with XPages using Bootstrap and JQuery and other tools. The template is developed bottom and up so you can change or replace the frontend if needed.   
+ABootStrapXPagesTmpl will give you head start creating web applications with XPages using Bootstrap and JQuery and other tools
 
 The project started off when we found out that customer demands did not meet our application. Our existing applications was created using One UI and standard XPages components and it did not fit. The customer needed it to work on multiple devices and PCs. And PCs come in many sizes and resolutions. 
 
@@ -15,9 +15,11 @@ ABootStrapXPagesTmpl is built using:
 - FontAwesome - http://fortawesome.github.io/Font-Awesome
 - Parsley - http://parsleyjs.org
 
+The template is developed bottom and up so you can replace the pieces you dont need.   
+
 The template uses a custom page setup for reusing components on many pages with out duplicating headers, footers and resouces on many pages.  
 
-The template uses REST interfaces for ALL data to and from the server. The REST interfaces demoed are custom servlets and standard view servlets from Domino.
+The template uses REST interfaces for ALL data to and from the server. The REST interfaces are custom servlets and standard view servlets from Domino. The servlets are created with EXTlib and setup so it is very easy to get started creating you're own REST interfaces. 
 
 ## Who is it for ?
 - You work on many different platforms, and want to use those same skills in as many projects as you can. 

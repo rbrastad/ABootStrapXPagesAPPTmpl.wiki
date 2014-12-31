@@ -1,5 +1,5 @@
 ## What ?
-ABootStrapXPagesTmpl will give you head start creating web applications with XPages using Bootstrap and JQuery and other tools you use in other projects. 
+ABootStrapXPagesTmpl will give you head start creating web applications with XPages using Bootstrap and JQuery and other tools. The template is developed bottom and up so you can change or replace the frontend if needed.   
 
 ABootStrapXPagesTmpl is built using:
 - Bootstrap Theme - http://getbootstrap.com
@@ -18,7 +18,7 @@ The template uses REST interfaces for ALL data to and from the server. The REST 
 - You are a coder and live in sourcecode mode.
 - You are a JAVA developer.
 - You are a Frontend developer.   
-- Want to Google and get an answer about a problem.
-
+- You are a XPages developer and want to take a look on the other side. 
+ 
 ## Demo
 View a demo of the application here: TO BE CREATED

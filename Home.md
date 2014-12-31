@@ -25,4 +25,4 @@ Easy to get started with BootStrap and REST interfaces beacause it is already se
 - Want to Google and get an answer about a problem.
 
 ## Demo
-View a demo of the application here: <TO BE CREATED>
+View a demo of the application here: TO BE CREATED

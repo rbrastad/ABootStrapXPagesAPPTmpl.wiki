@@ -13,8 +13,6 @@ The template uses a custom page setup for reusing components on many pages with 
 
 The template uses REST interfaces for ALL data to and from the server. The REST interfaces demoed are custom servlets and standard view servlets from Domino.
 
-Easy to get started with BootStrap and REST interfaces because it is already setup for you. Just add, update, remove... 
-
 ## Who is it for ?
 - You work on many different platforms, and want to use those same skills in as many projects as you can. 
 - You are a coder and live in sourcecode mode.

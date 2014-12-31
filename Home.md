@@ -6,9 +6,8 @@ The project started off when we found out that customer demands did not meet our
 After some researching we created this template with the tools we needed. 
 Its built from bottom and up and gives the developer the control that is needed. The template is setup with a "framework" for page rendering and REST interfaces for data. The template also shows how you can separate javascript client side and HTML for clean coding using JQuery.    
 
-So what did we do. 
+So what did we include in the template: 
 
-ABootStrapXPagesAPPTmpl is built using:
 - Bootstrap Theme - http://getbootstrap.com
 - JQuery  - http://jquery.com
 - Extension Librarys REST Servlets - http://extlib.openntf.org
@@ -16,7 +15,7 @@ ABootStrapXPagesAPPTmpl is built using:
 - FontAwesome - http://fortawesome.github.io/Font-Awesome
 - Parsley - http://parsleyjs.org
 
-The template is developed bottom and up so you can replace the pieces you dont need.   
+The template is developed bottom and up so you can add ,remove , update  the pieces you need.   
 
 The template uses a custom page setup for reusing components on many pages with out duplicating headers, footers and resouces on many pages.  
 

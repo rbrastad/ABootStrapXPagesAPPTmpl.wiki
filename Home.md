@@ -9,7 +9,7 @@ ABootStrapXPagesTmpl is built using:
 - FontAwesome - http://fortawesome.github.io/Font-Awesome
 - Parsley - http://parsleyjs.org
 
-And a custom page setup for reusing components on many pages. 
+- Custom page setup for reusing components on many pages. 
 
 ## Who is it for ?
 - You work on many different platforms, and want to use those same skills in as many projects as you can. 

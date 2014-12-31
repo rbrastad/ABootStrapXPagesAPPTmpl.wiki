@@ -2,12 +2,12 @@
 ABootStrapXPagesTmpl will give you head start creating web applications with XPages using Bootstrap and JQuery and other tools you use in other projects. 
 
 ABootStrapXPagesTmpl is built using:
-Bootstrap Theme - http://getbootstrap.com
-JQuery  - http://jquery.com
-Extension Librarys REST Servlets - http://extlib.openntf.org
-Datatables - http://datatables.net
-FontAwesome - http://fortawesome.github.io/Font-Awesome
-Parsley - http://parsleyjs.org
+- Bootstrap Theme - http://getbootstrap.com
+- JQuery  - http://jquery.com
+- Extension Librarys REST Servlets - http://extlib.openntf.org
+- Datatables - http://datatables.net
+- FontAwesome - http://fortawesome.github.io/Font-Awesome
+- Parsley - http://parsleyjs.org
 
 And a custom page setup for reusing components on many pages. 
 

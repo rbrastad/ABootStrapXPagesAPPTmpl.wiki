@@ -7,7 +7,7 @@ After some researching we create this template that we use in many projects as a
 
 So what did we do. 
 
-ABootStrapXPagesTmpl is built using:
+ABootStrapXPagesAPPTmpl is built using:
 - Bootstrap Theme - http://getbootstrap.com
 - JQuery  - http://jquery.com
 - Extension Librarys REST Servlets - http://extlib.openntf.org

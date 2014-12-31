@@ -1,5 +1,3 @@
-## Welcome to the ABootStrapXPagesTmpl wiki!
-
 ## What ?
 ABootStrapXPagesTmpl will give you head start creating web applications with XPages using Bootstrap and JQuery and other tools you use in other projects. 
 

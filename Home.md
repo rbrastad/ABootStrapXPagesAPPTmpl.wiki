@@ -1,5 +1,5 @@
 ## What ?
-ABootStrapXPagesTmpl will give you head start creating web applications with XPages using Bootstrap and JQuery and other tools
+ABootStrapXPagesAPPTmpl will give you head start creating web applications with XPages using Bootstrap and JQuery and other tools
 
 The project started off when we found out that customer demands did not meet our application. Our existing applications was created using One UI and standard XPages components and it did not fit. The customer needed it to work on multiple devices and PCs. And PCs come in many sizes and resolutions. 
 

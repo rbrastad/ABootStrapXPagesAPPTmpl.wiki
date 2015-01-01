@@ -4,7 +4,7 @@ ABootStrapXPagesAPPTmpl will give you head start creating web applications with 
 The project started off when we found out that customer demands did not meet our application. Our existing applications was created using One UI and standard XPages components and it did not fit. The customer needed it to work on multiple devices and PCs. And PCs come in many sizes and resolutions so we needed it to scale automatically. We also needed to implement an 3 click strategy from start page to result page. Lighting fast page loads...  
 
 After some researching we created this template with the tools we needed. 
-Its built from bottom and up and gives the developer the control that is needed. The template is a "framework/boilerplate" for a web application with page rendering configuration, REST interfaces for data, Themes for UI, JQuery for UI manipulation, DataTables for showing data in tables and gives you a tool to create a responsive web application tha uses standard wide spread solutions. 
+Its built from bottom and up and gives the developer the control that is needed. The template is a "framework/boilerplate" for a web application with page rendering configuration, REST interfaces for data, Themes for UI, JQuery for UI manipulation, DataTables for showing data in tables. It gives you a tool to create a responsive web application thas uses standard solutions found on the web that are used in many other platforms. 
 
 So what did we include in the template: 
 

@@ -15,8 +15,6 @@ So what did we include in the template:
 - FontAwesome - http://fortawesome.github.io/Font-Awesome
 - Parsley - http://parsleyjs.org
 
-The template is developed bottom and up so you can add ,remove , update  the pieces you need.   
-
 The template uses a custom page setup for reusing components on many pages with out duplicating headers, footers and resouces on many pages.  
 
 The template uses REST interfaces for ALL data to and from the server. The REST interfaces are custom servlets and standard view servlets from Domino. The servlets are created using EXTlib extensions and are  already setup so it is very easy to get started creating you're own REST interfaces. 
